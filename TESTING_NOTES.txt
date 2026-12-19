@@ -1,0 +1,12 @@
+Testing performed:
+1. Python syntax compilation for main.py, capsule_utils.py and the unit test file.
+2. Unit tests for saving/loading, missing file, case-insensitive title search, ready-on-today and locked-future status.
+3. Confirmed the status calculation is based on the current system date each time it is requested.
+4. Confirmed locked capsule menu output contains only the days remaining, not the message.
+5. Confirmed duplicate title and invalid/past date checks are present in the create flow.
+
+Run tests:
+python -m unittest discover -s tests -v
+
+Assignment limitation:
+The lock is an application-level lock only. The JSON file stores readable message text, as stated in the assignment.

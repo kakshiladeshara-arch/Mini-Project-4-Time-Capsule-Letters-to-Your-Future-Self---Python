@@ -1,0 +1,29 @@
+TIME CAPSULE – EXPECTED OUTPUT
+
+Example interaction (the number of days is calculated from the date the program is run):
+
+===== TIME CAPSULE =====
+1. Create a capsule
+2. View all capsules
+3. Open a capsule
+4. Next capsule to unlock
+5. Exit
+Enter your choice: 1
+
+--- Create a Capsule ---
+Enter title: My Semester Goal
+Enter message: Build one project on my own.
+Enter unlock date (DD-MM-YYYY): [enter a future date]
+Capsule sealed.
+
+When option 2 is selected, the capsule appears with its unlock date and Locked status.
+
+When option 3 is selected before the unlock date:
+Enter title: My Semester Goal
+This capsule is locked. Come back in [calculated] days.
+
+On or after the unlock date, option 3 displays:
+Your message:
+Build one project on my own.
+
+Option 4 displays the nearest upcoming locked capsule and its remaining days.
